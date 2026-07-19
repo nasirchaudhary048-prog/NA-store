@@ -1,0 +1,25 @@
+import { Category } from "@/types";
+
+export const categories: Category[] = [
+  { id: "electronics", name: "Electronics", slug: "electronics", image: "https://images.unsplash.com/photo-1498049794561-7780e7231661?w=600&q=80" },
+  { id: "mobiles", name: "Mobiles", slug: "mobiles", image: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&q=80" },
+  { id: "laptops", name: "Laptops", slug: "laptops", image: "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600&q=80" },
+  { id: "fashion-men", name: "Men's Fashion", slug: "fashion-men", image: "https://images.unsplash.com/photo-1516257984-b1b4d707412e?w=600&q=80" },
+  { id: "fashion-women", name: "Women's Fashion", slug: "fashion-women", image: "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600&q=80" },
+  { id: "fashion-kids", name: "Kids' Fashion", slug: "fashion-kids", image: "https://images.unsplash.com/photo-1522771930-78848d9293e8?w=600&q=80" },
+  { id: "shoes", name: "Shoes", slug: "shoes", image: "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&q=80" },
+  { id: "watches", name: "Watches", slug: "watches", image: "https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=600&q=80" },
+  { id: "beauty", name: "Beauty", slug: "beauty", image: "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600&q=80" },
+  { id: "health", name: "Health", slug: "health", image: "https://images.unsplash.com/photo-1512069772995-ec65ed45afd6?w=600&q=80" },
+  { id: "grocery", name: "Grocery", slug: "grocery", image: "https://images.unsplash.com/photo-1542838132-92c53300491e?w=600&q=80" },
+  { id: "home-kitchen", name: "Home & Kitchen", slug: "home-kitchen", image: "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=600&q=80" },
+  { id: "furniture", name: "Furniture", slug: "furniture", image: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=80" },
+  { id: "sports", name: "Sports", slug: "sports", image: "https://images.unsplash.com/photo-1517649763962-0c623066013b?w=600&q=80" },
+  { id: "toys", name: "Toys", slug: "toys", image: "https://images.unsplash.com/photo-1558877385-8c1b8bbb5b04?w=600&q=80" },
+  { id: "automotive", name: "Automotive", slug: "automotive", image: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=600&q=80" },
+  { id: "pet-supplies", name: "Pet Supplies", slug: "pet-supplies", image: "https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=600&q=80" },
+  { id: "books", name: "Books", slug: "books", image: "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600&q=80" },
+  { id: "office-supplies", name: "Office Supplies", slug: "office-supplies", image: "https://images.unsplash.com/photo-1497032205916-ac775f0649ae?w=600&q=80" },
+  { id: "gaming", name: "Gaming", slug: "gaming", image: "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=600&q=80" },
+  { id: "accessories", name: "Accessories", slug: "accessories", image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80" },
+];
